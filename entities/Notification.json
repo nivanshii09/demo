@@ -1,0 +1,39 @@
+{
+  "name": "Notification",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "info",
+        "success",
+        "warning",
+        "error"
+      ],
+      "default": "info"
+    },
+    "read": {
+      "type": "boolean",
+      "default": false
+    },
+    "target_role": {
+      "type": "string",
+      "enum": [
+        "all",
+        "admin",
+        "student"
+      ],
+      "default": "all"
+    }
+  },
+  "required": [
+    "title",
+    "message"
+  ]
+}

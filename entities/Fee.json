@@ -1,0 +1,66 @@
+{
+  "name": "Fee",
+  "type": "object",
+  "properties": {
+    "student_id": {
+      "type": "string"
+    },
+    "amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "fee_type": {
+      "type": "string",
+      "enum": [
+        "tuition",
+        "library",
+        "lab",
+        "hostel",
+        "transport",
+        "exam",
+        "other"
+      ]
+    },
+    "semester": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "paid",
+        "pending",
+        "overdue",
+        "partial"
+      ],
+      "default": "pending"
+    },
+    "payment_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cash",
+        "card",
+        "bank_transfer",
+        "online"
+      ]
+    },
+    "receipt_number": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "student_id",
+    "amount",
+    "fee_type",
+    "status"
+  ]
+}

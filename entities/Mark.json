@@ -1,0 +1,43 @@
+{
+  "name": "Mark",
+  "type": "object",
+  "properties": {
+    "student_id": {
+      "type": "string"
+    },
+    "course_id": {
+      "type": "string"
+    },
+    "exam_type": {
+      "type": "string",
+      "enum": [
+        "midterm",
+        "final",
+        "quiz",
+        "assignment",
+        "project"
+      ]
+    },
+    "marks_obtained": {
+      "type": "number",
+      "minimum": 0
+    },
+    "total_marks": {
+      "type": "number",
+      "minimum": 1
+    },
+    "grade": {
+      "type": "string"
+    },
+    "remarks": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "student_id",
+    "course_id",
+    "exam_type",
+    "marks_obtained",
+    "total_marks"
+  ]
+}

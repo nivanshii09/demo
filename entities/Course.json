@@ -1,0 +1,54 @@
+{
+  "name": "Course",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "faculty": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string",
+      "enum": [
+        "Computer Science",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Business Administration",
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ]
+    },
+    "credits": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 6
+    },
+    "semester": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "description": {
+      "type": "string"
+    },
+    "max_students": {
+      "type": "number",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "name",
+    "code",
+    "department",
+    "credits",
+    "semester"
+  ]
+}

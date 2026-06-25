@@ -1,0 +1,80 @@
+{
+  "name": "Student",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "roll_number": {
+      "type": "string",
+      "minLength": 1
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "department": {
+      "type": "string",
+      "enum": [
+        "Computer Science",
+        "Electrical Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Business Administration",
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ]
+    },
+    "semester": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "phone": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "Male",
+        "Female",
+        "Other"
+      ]
+    },
+    "guardian_name": {
+      "type": "string"
+    },
+    "guardian_phone": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "graduated",
+        "suspended"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "name",
+    "roll_number",
+    "email",
+    "department",
+    "semester"
+  ]
+}
